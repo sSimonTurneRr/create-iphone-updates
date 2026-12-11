@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.0/icon.png",
       "versions": [
         {
+          "version": "1.0.1",
+          "buildVersion": "13",
+          "date": "2026-12-11",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.1/Crate.ipa",
+          "size": 425298,
+          "sha256": "64e7fadffba1eb1e1aeaa8a96e506d77bcddca6a97a853e288dd360e86c1176a",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Fixes the bogus file import alert when opening Crate from SideStore."
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "11",
           "date": "2026-12-11",
