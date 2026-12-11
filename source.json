@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.0/icon.png",
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "15",
+          "date": "2026-12-11",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.2/Crate.ipa",
+          "size": 468999,
+          "sha256": "e2c65e0910b52ae36c9beec559e21ddc3e2f72ae5d69ce2150cccf2ddd28b9bf",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Shows queue and download progress, adds deletion for tracks and albums, and displays the installed version."
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "13",
           "date": "2026-12-11",
