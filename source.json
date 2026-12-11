@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.2.0/icon.png",
       "versions": [
         {
+          "version": "1.3.0",
+          "buildVersion": "36",
+          "date": "2026-12-12",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.3.0/Crate.ipa",
+          "size": 1298208,
+          "sha256": "2d89d8ee7f639951600cb8b83ee37b8a6b3d0df0670cebc123fd13aa8edb8ce5",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Redesigned Disc Memo, See-Thru Gel, and See-Thru Bitmap with distinct racks, transport controls, and track drawers."
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "31",
           "date": "2026-12-11",
