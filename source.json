@@ -2,15 +2,25 @@
   "name": "Crate",
   "subtitle": "Personal iPhone updates",
   "description": "Install Crate and get new builds through SideStore.",
-  "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.0/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.1.0/icon.png",
   "apps": [
     {
       "name": "Crate",
       "bundleIdentifier": "app.crate.personal",
       "developerName": "Crate",
       "localizedDescription": "An offline music library, player, and Soulseek client.",
-      "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.0/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.1.0/icon.png",
       "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "21",
+          "date": "2026-12-11",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.1.0/Crate.ipa",
+          "size": 623818,
+          "sha256": "e43ed0ecb760b0e712bcd2698a35fa7866e0c8a3c4cacf2cf599a5ef9679215c",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Front-facing CD rack, tap-to-play covers, an artwork-first player, system audio output, and a new Home Screen icon."
+        },
         {
           "version": "1.0.3",
           "buildVersion": "19",
