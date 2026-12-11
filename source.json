@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.0/icon.png",
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "19",
+          "date": "2026-12-11",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.0.3/Crate.ipa",
+          "size": 520280,
+          "sha256": "338775d6b254b17bc3ec445a7fe538c4987d893f8fbbb7a4c9256ba38a8a9104",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Adds local listening stats, full-screen album art, and room to scroll past the mini-player."
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "15",
           "date": "2026-12-11",
