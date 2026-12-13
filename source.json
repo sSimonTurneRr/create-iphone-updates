@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.2.0/icon.png",
       "versions": [
         {
+          "version": "1.3.6",
+          "buildVersion": "52",
+          "date": "2026-12-13",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.3.6/Crate.ipa",
+          "size": 1379762,
+          "sha256": "404fee2d91e05e8bf8cc0c074e6b5e32cee19385b472f3671957a7f755bcf02c",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Preserves repeat queue positions during edits, reduces redraws during downloads, and processes embedded covers in the background. Includes library and retry safeguards."
+        },
+        {
           "version": "1.3.5",
           "buildVersion": "50",
           "date": "2026-12-13",
