@@ -12,6 +12,16 @@
       "iconURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.2.0/icon.png",
       "versions": [
         {
+          "version": "1.3.5",
+          "buildVersion": "50",
+          "date": "2026-12-13",
+          "downloadURL": "https://raw.githubusercontent.com/sSimonTurneRr/create-iphone-updates/main/builds/1.3.5/Crate.ipa",
+          "size": 1376655,
+          "sha256": "f2dadba9c94bb7480345282ab967367b2c39f16c1fc260a1374dfedf1cb3f32c",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Less playback-related redraw work, faster artwork loading, and lighter track drawers."
+        },
+        {
           "version": "1.3.4",
           "buildVersion": "48",
           "date": "2026-12-12",
